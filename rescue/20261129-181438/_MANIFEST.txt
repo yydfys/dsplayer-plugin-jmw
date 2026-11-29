@@ -1,0 +1,14 @@
+# 上游删文件归档清单
+上游: JMWpower/dsplayer-plugin
+我的仓库: yydfys/dsplayer-plugin-jmw (main)
+时间: 2026-11-29 18:14:40 CST
+上游 head: 0e4e7ee3a911fac30841625c65ba0d4a32a6a17a
+被删文件数: 7
+---
+packages/legado-shelf-library-1.1.0.zip
+packages/legado-shelf-library-1.1.1.zip
+packages/legado-shelf-library-1.1.2.zip
+packages/legado-shelf-library-1.2.0.zip
+packages/legado-shelf-library-1.2.1.zip
+packages/legado-shelf-library-1.2.2.zip
+packages/tgdrama-1.45.2.zip
